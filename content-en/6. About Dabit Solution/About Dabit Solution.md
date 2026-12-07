@@ -72,7 +72,7 @@ Our own communication protocol for real-time message transfer at industrial site
 
 #### Connectivity and expansion
 - **LAN-to-serial converter**: The DB300E (wired) converter connects existing serial devices to a network.
-- **Wireless option board**: When you attach the DBW320 to the controller, you can change the LED display text from a phone over Wi-Fi.
+- **Wireless option board**: When you attach the DBW300 to the controller, you can change the LED display text from a phone over Wi-Fi.
 - **Option modules**: You can connect many external devices, such as temperature/humidity and brightness sensors, GPS receivers, Discrete Signal Input Boards for PLC integration, and RTC modules.
 
 #### Integrated operation software: DabitOne

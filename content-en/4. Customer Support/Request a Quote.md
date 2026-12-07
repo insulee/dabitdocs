@@ -18,7 +18,7 @@ We provide quotes mainly for these products.
 1. **LED display controllers**
    - LED display controllers: DB520, DB720 (new products in 2026), DB500, DB502, DB600, and more
    - LAN-to-serial converters: DB300E and more
-   - Wireless option board: DBW320
+   - Wireless option board: DBW300
 
 2. **LED modules**
    - [[3.1. LED Module Information and Display Signals|See Dabit Solution LED modules]]
