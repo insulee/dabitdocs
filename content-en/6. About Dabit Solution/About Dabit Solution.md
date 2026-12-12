@@ -64,7 +64,7 @@ Our own communication protocol for real-time message transfer at industrial site
 | --- | --- | --- | --- | --- |
 | **DB500** | 32 modules (2 rows × 16 columns) | 256 colors | TTL, RS232, Ethernet / RS485 | Small to medium industrial information displays, system integration |
 | **DB502** | 32 modules (2 rows × 16 columns) | 256 colors | TTL, RS232 / RS485 | Applications based on serial communication |
-| **DB600** | 64 modules (T: 4 rows × 16 columns · U: 8 rows × 8 columns) | 256 colors | TTL, RS232, Ethernet / RS485 | Medium to large industrial LED displays, multi-panel setups |
+| **DB600** | 64 modules (T: 4 rows × 16 columns) | 256 colors | TTL, RS232, Ethernet / RS485 | Medium to large industrial LED displays, multi-panel setups |
 | **DB520** | 64 modules (2 rows × 32 columns) | 256 colors | Ethernet, RS232/RS485, USB, SD (built-in web server) | 256-color content on setups the size of existing controllers |
 | **DB720** | 128 modules (T: 4 rows × 32 columns · U: 8 rows × 14 columns) | 256 colors (16-bit color option: 65,536 colors) | Ethernet, RS232/RS485, USB, SD (built-in web server) | Large LED displays, high-color content |
 
