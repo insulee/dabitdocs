@@ -7,6 +7,15 @@ title: Software Downloads
 - Get the latest **DabitOne** from the [Dabit Solution official download page](https://dabitsol.com/en/download/)
 - If you need an older version, [[Training and Directions|contact Dabit Solution]]
 
+#### When you change to a new DabitOne version — keep your settings
+
+The compressed file of a new version has a default settings file (`config.properties`). If you extract it over the old files as it is, your settings change to the default values.
+
+1. Close DabitOne
+2. Copy `config.properties` in your DabitOne folder to another place
+3. Extract the compressed file of the new version into the same folder, over the old files
+4. Put the copied `config.properties` back into that folder (overwrite)
+
 #### How are DabitOne and DabitChe different?
 
 **DabitOne** and **DabitChe** are **two different programs**. DabitOne is not a new name for DabitChe.
